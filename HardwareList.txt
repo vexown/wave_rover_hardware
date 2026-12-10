@@ -77,6 +77,7 @@ Use it as a reference when buying replacement parts.
 	- Waveshare 3S UPS module: https://www.waveshare.com/ups-module-3s.htm + 3x Li-Ion Sanyo NCR18650GA 3.6V 3450mAh 10A
 
 16. GNSS module for positioning
-	- ublox NEO-M8N module on a GY-GPS6mV2 board (this board usually comes with NEO-M6 so careful) https://kamami.pl/moduly/1199860-ublox-gygpsv1-neo-8m-modul-gps-5902186329645.html 
+	- u-blox NEO-M8L module on a GY-GPS6mV2 board (this board usually comes with NEO-M6 so careful; sold as NEO-M8N, the module itself reports NEO-M8L with ADR firmware and a built-in IMU) https://kamami.pl/moduly/1199860-ublox-gygpsv1-neo-8m-modul-gps-5902186329645.html 
+	- wired to the Raspberry Pi's uart5 (GPIO12/13, see wave_rover_pi PI_SETUP.md section 4)
 	- ceramic antenna (comes with the module, on a small pigtail terminated with IPEX)
 	- 3D printed mount (see GNSS_Holder.stl)
