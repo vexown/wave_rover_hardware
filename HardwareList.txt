@@ -10,6 +10,7 @@ Use it as a reference when buying replacement parts.
 4. Power Supply for Lower Computer, Motor Controller, Wheel Motors, and BL-M8812EU2 module 
 	- Waveshare 3S UPS module: https://www.waveshare.com/ups-module-3s.htm
 	- Batteries for Power Supply - Sanyo NCR18650GA - akumulator Li-Ion 18650 3,7V 3500mAh
+	- Protection IC, thresholds and cell limits: Schematics/Waveshare_UPS_Module_3S/README.md
 
 5. Motors (x4) - https://pl.aliexpress.com/item/1005005948951185.html?spm=a2g0o.store_pc_allItems_or_groupList.0.0.3d126652mTZI8J&pdp_npi=4%40dis%21PLN%2166%2C54%20z%C5%82%2164%2C19%20z%C5%82%21%21%21127.28%21122.79%21%40211b617b17593505124053754ea790%2112000041755075654%21sh%21PL%212606898544%21X&_gl=1*1iqk10o*_gcl_aw*R0NMLjE3NTkwODQ3MDQuQ2p3S0NBand1ZVBHQmhCWkVpd0FJR0NWUzdJT3RnMkZFLXktcTJjM0pkbFpsZTlfZDVhR2lHVVRRcm1Cd1VSQ0ZmOG91WTVoeF96WTd4b0NrU29RQXZEX0J3RQ..*_gcl_dc*R0NMLjE3NTkwODQ3MDQuQ2p3S0NBand1ZVBHQmhCWkVpd0FJR0NWUzdJT3RnMkZFLXktcTJjM0pkbFpsZTlfZDVhR2lHVVRRcm1Cd1VSQ0ZmOG91WTVoeF96WTd4b0NrU29RQXZEX0J3RQ..*_gcl_au*MTc4NjU5MTk4Ni4xNzU5MDgyNDk5*_ga*MTQzODY0ODI2NC4xNzM5NjI2Mjgz*_ga_VED1YSGNC7*czE3NTkzNDg0OTgkbzIxJGcxJHQxNzU5MzUwNTEzJGo0OSRsMCRoMA..&gatewayAdapt=glo2pol#nav-specification
     - Model: JGB37-520 Encoder Pulley
@@ -74,7 +75,7 @@ Use it as a reference when buying replacement parts.
 	- BL-M8812EU with two 5.8GHz antennas for wireless link (see point 17)
 	- Waveshare 7inch Capacitive Touch Screen LCD (H), 1024×600, HDMI (https://www.waveshare.com/7inch-hdmi-lcd-h.htm?srsltid=AYCX9vJNE794-IBuaVDfhIoO9wDA_02usUjqr42hYzXec5pWhAw4y1W9)
 	- Xbox 360 Controller + dedicated Microsoft receiver for it (connects via USB to the Pi, the controller itself is wireless)
-	- Waveshare 3S UPS module: https://www.waveshare.com/ups-module-3s.htm + 3x Li-Ion Sanyo NCR18650GA 3.6V 3450mAh 10A
+	- Waveshare 3S UPS module: https://www.waveshare.com/ups-module-3s.htm + 3x Li-Ion Sanyo NCR18650GA 3.6V 3450mAh 10A (same as the rover driver supply)
 
 16. GNSS module for positioning
 	- u-blox NEO-M8L module on a GY-GPS6mV2 board (this board usually comes with NEO-M6 so careful; sold as NEO-M8N, the module itself reports NEO-M8L with ADR firmware and a built-in IMU) https://kamami.pl/moduly/1199860-ublox-gygpsv1-neo-8m-modul-gps-5902186329645.html 
